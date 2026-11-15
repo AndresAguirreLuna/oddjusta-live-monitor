@@ -169,7 +169,7 @@ describe('MonitorService paper simulation', () => {
 
   it('syn-003 cierra ≤60 con Back Draw a cuota acortada: red ≠ -liability', async () => {
     const excelPath = join(tmpdir(), `oddjusta-paper-loss-${Date.now()}.xlsx`);
-    // Solo syn-003 para no saturar el tope de 2 ops
+    // Solo syn-003 para aislar el escenario de cierre ≤60
     const seed = new SyntheticFeed().getMatches().filter((m) => m.eventId === 'syn-003');
     const monitor = new MonitorService(new SyntheticFeed(seed), {
       excelPath,

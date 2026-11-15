@@ -70,14 +70,15 @@ describe('evaluateEntryCandidate', () => {
     assert.equal(result.matches, true);
   });
 
-  it('rechaza cuando ya hay 2 operaciones abiertas', () => {
+  it('rechaza cuando ya hay 5 operaciones abiertas (tope)', () => {
+    assert.equal(PILOT_RULE.maxOperations, 5);
     const result = evaluateEntryCandidate(baseMatch(), PILOT_RULE.maxOperations);
     assert.equal(result.matches, false);
     assert.ok(result.reasons.some((r) => r.includes('operaciones')));
   });
 
-  it('acepta con 1 operación abierta', () => {
-    const result = evaluateEntryCandidate(baseMatch(), 1);
+  it('acepta con 4 operaciones abiertas (bajo el tope de 5)', () => {
+    const result = evaluateEntryCandidate(baseMatch(), 4);
     assert.equal(result.matches, true);
   });
 });

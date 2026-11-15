@@ -9,7 +9,7 @@ Herramienta **personal** de alertas y **paper trading simulado** para la regla p
 2. Si hay match duro → **alerta desktop + UI** (`candidato — confirmar presión ofensiva (manual)`) y **abre una entrada paper simulada**.
 3. Simula la **salida** según el feed: ganadora tras **primer gol**; revisión **~45′** (alerta); cierre forzado **≤60′** si no hay condiciones favorables.
 4. Guarda el **registro** de cada op (entrada/salida, P&L simulado, motivo) y actualiza un **Excel** con historial + **% éxito** / **% no éxito**.
-5. Tope de **2 operaciones** simultáneas.
+5. Tope de **5 operaciones** simultáneas.
 
 ## Paper trading — convención de stake
 

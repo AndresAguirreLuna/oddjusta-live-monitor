@@ -143,7 +143,7 @@ export const PILOT_RULE = {
   prematchFavoriteMin: 1.5,
   prematchFavoriteMax: 2.1,
   over25MaxExclusive: 1.9,
-  maxOperations: 2,
+  maxOperations: 5,
   bankrollPercentReminder: 1,
   halftimeReviewMinute: 45,
   hardCloseMinute: 60,
